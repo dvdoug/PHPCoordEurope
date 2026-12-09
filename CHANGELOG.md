@@ -1,6 +1,8 @@
 # Changelog
 
 ## [Unreleased]
+### Changed
+- Updates to extents for UK
 
 ## [1.10.0] - 2026-10-16
 ### Added
