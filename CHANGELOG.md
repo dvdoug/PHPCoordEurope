@@ -1,6 +1,8 @@
 # Changelog
 
 ## [Unreleased]
+
+## [1.10.1] - 2026-12-09
 ### Changed
 - Updates to extents for UK
 
@@ -64,7 +66,8 @@
 ## 1.0.0 - 2021-04-25
 Initial release
 
-[Unreleased]: https://github.com/dvdoug/PHPCoordEurope/compare/v1.10.0...HEAD
+[Unreleased]: https://github.com/dvdoug/PHPCoordEurope/compare/v1.10.1...HEAD
+[1.10.1]: https://github.com/dvdoug/PHPCoordEurope/compare/v1.10.0...v1.10.1
 [1.10.0]: https://github.com/dvdoug/PHPCoordEurope/compare/v1.9.1...v1.10.0
 [1.9.1]: https://github.com/dvdoug/PHPCoordEurope/compare/v1.9.0...v1.9.1
 [1.9.0]: https://github.com/dvdoug/PHPCoordEurope/compare/v1.8.0...v1.9.0
